@@ -1,0 +1,813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>975</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>700</width>
+    <height>975</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>700</width>
+    <height>975</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Order Ticket</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow, QWidget#centralwidget {
+    background-color: #FAFDF7;
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    color: #1A2E05;
+}
+
+QGroupBox {
+    background-color: #F3F8EC;
+    border: 1px solid #D5E5C3;
+    border-radius: 10px;
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #365314;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 14px;
+    padding: 0 6px;
+}
+
+QLineEdit, QTextEdit, QSpinBox {
+    background-color: #FFFFFF;
+    border: 1px solid #C5D9B0;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 13px;
+    color: #1A2E05;
+}
+QLineEdit:focus, QTextEdit:focus, QSpinBox:focus {
+    border: 1.5px solid #4D7C0F;
+}
+
+QRadioButton {
+    font-size: 13px;
+    spacing: 8px;
+    color: #1A2E05;
+}
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+}
+
+QPushButton {
+    background-color: #E8EFE0;
+    border: 1px solid #C5D9B0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #365314;
+}
+QPushButton:hover {
+    background-color: #DCE7D0;
+}
+QPushButton:pressed {
+    background-color: #CCE0B8;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>24</x>
+      <y>20</y>
+      <width>652</width>
+      <height>56</height>
+     </rect>
+    </property>
+    <property name="layoutDirection">
+     <enum>Qt::LeftToRight</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-size: 25px;
+font-weight: bold;
+color: #365314;
+letter-spacing: 1px;</string>
+    </property>
+    <property name="text">
+     <string>FRESH SUGARCANE JUICE ORDER</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="groupBox">
+    <property name="geometry">
+     <rect>
+      <x>24</x>
+      <y>96</y>
+      <width>316</width>
+      <height>205</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Customer Info</string>
+    </property>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>40</y>
+       <width>65</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Phone:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit">
+     <property name="geometry">
+      <rect>
+       <x>82</x>
+       <y>40</y>
+       <width>134</width>
+       <height>34</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton">
+     <property name="geometry">
+      <rect>
+       <x>224</x>
+       <y>40</y>
+       <width>76</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #3F6212;
+    border: 1.5px solid #4D7C0F;
+    border-radius: 6px;
+}
+QPushButton:hover {
+    background-color: #ECFCCB;
+}
+QPushButton:pressed {
+    background-color: #D9F99D;
+}</string>
+     </property>
+     <property name="text">
+      <string>Check</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>92</y>
+       <width>65</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Name:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>82</x>
+       <y>92</y>
+       <width>218</width>
+       <height>34</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>144</y>
+       <width>284</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; color: #4D7C0F; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Status:</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_2">
+    <property name="geometry">
+     <rect>
+      <x>24</x>
+      <y>324</y>
+      <width>316</width>
+      <height>410</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Delivery &amp;&amp; Contact (New Customer)</string>
+    </property>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>34</y>
+       <width>140</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Delivery Area:</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="radioButton">
+     <property name="geometry">
+      <rect>
+       <x>36</x>
+       <y>66</y>
+       <width>150</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="text">
+      <string>Lincoln</string>
+     </property>
+     <attribute name="buttonGroup">
+      <string notr="true">button_group_1</string>
+     </attribute>
+    </widget>
+    <widget class="QRadioButton" name="radioButton_2">
+     <property name="geometry">
+      <rect>
+       <x>36</x>
+       <y>96</y>
+       <width>200</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="text">
+      <string>Omaha / Suburban</string>
+     </property>
+     <attribute name="buttonGroup">
+      <string notr="true">button_group_1</string>
+     </attribute>
+    </widget>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>140</y>
+       <width>56</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Street:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_3">
+     <property name="geometry">
+      <rect>
+       <x>74</x>
+       <y>140</y>
+       <width>226</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>e.g. 123 Main St, apt 1</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>190</y>
+       <width>48</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>City:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_4">
+     <property name="geometry">
+      <rect>
+       <x>62</x>
+       <y>190</y>
+       <width>104</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>e.g. Lincoln</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_8">
+     <property name="geometry">
+      <rect>
+       <x>176</x>
+       <y>190</y>
+       <width>34</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Zip:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_5">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>190</y>
+       <width>90</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>e.g. 12345</string>
+     </property>
+    </widget>
+    <widget class="QGroupBox" name="groupBox_3">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>255</y>
+       <width>284</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QGroupBox {
+    background-color: #FAFDF7;
+    border: 1px solid #D5E5C3;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #365314;
+}</string>
+     </property>
+     <property name="title">
+      <string>Preferred Contact</string>
+     </property>
+     <widget class="QRadioButton" name="radioButton_3">
+      <property name="geometry">
+       <rect>
+        <x>24</x>
+        <y>40</y>
+        <width>150</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="cursor">
+       <cursorShape>PointingHandCursor</cursorShape>
+      </property>
+      <property name="text">
+       <string>Text (SMS)</string>
+      </property>
+      <attribute name="buttonGroup">
+       <string notr="true">button_group_2</string>
+      </attribute>
+     </widget>
+     <widget class="QRadioButton" name="radioButton_4">
+      <property name="geometry">
+       <rect>
+        <x>24</x>
+        <y>78</y>
+        <width>150</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="cursor">
+       <cursorShape>PointingHandCursor</cursorShape>
+      </property>
+      <property name="text">
+       <string>Call</string>
+      </property>
+      <attribute name="buttonGroup">
+       <string notr="true">button_group_2</string>
+      </attribute>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_4">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>96</y>
+      <width>316</width>
+      <height>415</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Select Quantity</string>
+    </property>
+    <widget class="QLabel" name="label_9">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>46</y>
+       <width>190</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>16 oz Bottle ($8.00):</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_10">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>96</y>
+       <width>190</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>1 Gallon      ($60.00):</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_11">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>156</y>
+       <width>180</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600;</string>
+     </property>
+     <property name="text">
+      <string>Special Instructions:</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="textEdit">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>188</y>
+       <width>284</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>e.g. No calamansi, leave at door,...</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_2">
+     <property name="geometry">
+      <rect>
+       <x>68</x>
+       <y>346</y>
+       <width>180</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #3F6212;
+    border: 1.5px solid #4D7C0F;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #ECFCCB;
+}
+QPushButton:pressed {
+    background-color: #D9F99D;
+}</string>
+     </property>
+     <property name="text">
+      <string>ADD TO CART</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="spinBox">
+     <property name="geometry">
+      <rect>
+       <x>220</x>
+       <y>46</y>
+       <width>80</width>
+       <height>34</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="spinBox_2">
+     <property name="geometry">
+      <rect>
+       <x>220</x>
+       <y>96</y>
+       <width>80</width>
+       <height>34</height>
+      </rect>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_5">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>534</y>
+      <width>316</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Order Summary</string>
+    </property>
+    <widget class="QLabel" name="label_12">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>38</y>
+       <width>284</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 13px; font-weight: 600; color: #365314;</string>
+     </property>
+     <property name="text">
+      <string> 16 oz: 0          |          1 Gallon: 0</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="Line" name="line">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>72</y>
+       <width>284</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #D5E5C3;</string>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Plain</enum>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_13">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>92</y>
+       <width>71</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 14px;</string>
+     </property>
+     <property name="text">
+      <string>Subtotal: </string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_14">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>124</y>
+       <width>81</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 14px;</string>
+     </property>
+     <property name="text">
+      <string>Delivery Fee: </string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_15">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>156</y>
+       <width>51</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 15px; font-weight: bold; color: #365314;</string>
+     </property>
+     <property name="text">
+      <string>Total:</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_18">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>100</y>
+       <width>47</width>
+       <height>13</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 14px;</string>
+     </property>
+     <property name="text">
+      <string>$0.00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_19">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>130</y>
+       <width>47</width>
+       <height>13</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 14px;</string>
+     </property>
+     <property name="text">
+      <string>$0.00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_20">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>160</y>
+       <width>47</width>
+       <height>13</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 14px;</string>
+     </property>
+     <property name="text">
+      <string>$0.00</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="label_16">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>746</y>
+      <width>316</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-size: 12px; color: #4B5563;</string>
+    </property>
+    <property name="text">
+     <string>*Free delivery: &gt;5x 16oz (Lincoln),
+ &gt;10x 16oz (Omaha), or 1+ Gallon.</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_3">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>812</y>
+      <width>184</width>
+      <height>46</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #4D7C0F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #3F6212;
+}
+QPushButton:pressed {
+    background-color: #365314;
+}</string>
+    </property>
+    <property name="text">
+     <string>SUBMIT ORDER</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_4">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>812</y>
+      <width>116</width>
+      <height>46</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="text">
+     <string>CLEAR</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_17">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>880</y>
+      <width>316</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-size: 13px; font-weight: 600; color: #3F6212;</string>
+    </property>
+    <property name="text">
+     <string>Order received! We will contact you shortly.</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+ <buttongroups>
+  <buttongroup name="button_group_1">
+   <property name="exclusive">
+    <bool>true</bool>
+   </property>
+  </buttongroup>
+  <buttongroup name="button_group_2"/>
+ </buttongroups>
+</ui>
