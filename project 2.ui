@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>MainWindow</class>
- <widget class="QMainWindow" name="MainWindow">
+ <class>OrderTicket</class>
+ <widget class="QMainWindow" name="OrderTicket">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -26,12 +26,12 @@
    <string>Order Ticket</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QLabel" name="label">
+   <widget class="QLabel" name="title_label">
     <property name="geometry">
      <rect>
-      <x>20</x>
+      <x>0</x>
       <y>10</y>
-      <width>691</width>
+      <width>701</width>
       <height>61</height>
      </rect>
     </property>
@@ -52,7 +52,7 @@
      <set>Qt::AlignCenter</set>
     </property>
    </widget>
-   <widget class="QGroupBox" name="groupBox">
+   <widget class="QGroupBox" name="customer_group_box">
     <property name="geometry">
      <rect>
       <x>20</x>
@@ -69,7 +69,7 @@
     <property name="title">
      <string>    Customer Info</string>
     </property>
-    <widget class="QLabel" name="label_2">
+    <widget class="QLabel" name="phone_label">
      <property name="geometry">
       <rect>
        <x>20</x>
@@ -87,13 +87,13 @@
       <string>Phone:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="lineEdit">
+    <widget class="QLineEdit" name="phone_input">
      <property name="geometry">
       <rect>
        <x>100</x>
        <y>40</y>
        <width>131</width>
-       <height>20</height>
+       <height>21</height>
       </rect>
      </property>
      <property name="font">
@@ -102,25 +102,7 @@
       </font>
      </property>
     </widget>
-    <widget class="QPushButton" name="pushButton">
-     <property name="geometry">
-      <rect>
-       <x>240</x>
-       <y>40</y>
-       <width>71</width>
-       <height>23</height>
-      </rect>
-     </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="text">
-      <string>Check</string>
-     </property>
-    </widget>
-    <widget class="QLabel" name="label_3">
+    <widget class="QLabel" name="name_label">
      <property name="geometry">
       <rect>
        <x>20</x>
@@ -138,13 +120,13 @@
       <string>Name:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="lineEdit_2">
+    <widget class="QLineEdit" name="name_input">
      <property name="geometry">
       <rect>
        <x>100</x>
        <y>80</y>
        <width>201</width>
-       <height>20</height>
+       <height>21</height>
       </rect>
      </property>
      <property name="font">
@@ -153,7 +135,7 @@
       </font>
      </property>
     </widget>
-    <widget class="QLabel" name="label_4">
+    <widget class="QLabel" name="status_label">
      <property name="geometry">
       <rect>
        <x>20</x>
@@ -171,8 +153,26 @@
       <string>Status:</string>
      </property>
     </widget>
+    <widget class="QPushButton" name="check_button">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>42</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Check</string>
+     </property>
+    </widget>
    </widget>
-   <widget class="QGroupBox" name="groupBox_2">
+   <widget class="QGroupBox" name="delivery_group_box">
     <property name="geometry">
      <rect>
       <x>20</x>
@@ -189,7 +189,7 @@
     <property name="title">
      <string>Delivery &amp;&amp; Contact (New Customer)</string>
     </property>
-    <widget class="QLabel" name="label_5">
+    <widget class="QLabel" name="area_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -207,7 +207,7 @@
       <string>Delivery Area:</string>
      </property>
     </widget>
-    <widget class="QRadioButton" name="radioButton">
+    <widget class="QRadioButton" name="lincoln_button">
      <property name="geometry">
       <rect>
        <x>50</x>
@@ -228,7 +228,7 @@
       <string notr="true">button_group_1</string>
      </attribute>
     </widget>
-    <widget class="QRadioButton" name="radioButton_2">
+    <widget class="QRadioButton" name="omaha_button">
      <property name="geometry">
       <rect>
        <x>50</x>
@@ -249,7 +249,7 @@
       <string notr="true">button_group_1</string>
      </attribute>
     </widget>
-    <widget class="QLabel" name="label_6">
+    <widget class="QLabel" name="street_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -267,13 +267,13 @@
       <string>Street:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="lineEdit_3">
+    <widget class="QLineEdit" name="street_input">
      <property name="geometry">
       <rect>
        <x>60</x>
        <y>130</y>
        <width>241</width>
-       <height>20</height>
+       <height>21</height>
       </rect>
      </property>
      <property name="font">
@@ -285,7 +285,7 @@
       <string>e.g. 123 Main St, apt 1</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_7">
+    <widget class="QLabel" name="city_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -303,13 +303,13 @@
       <string>City:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="lineEdit_4">
+    <widget class="QLineEdit" name="city_input">
      <property name="geometry">
       <rect>
        <x>60</x>
        <y>170</y>
        <width>91</width>
-       <height>20</height>
+       <height>21</height>
       </rect>
      </property>
      <property name="font">
@@ -324,7 +324,7 @@
       <string>e.g. Lincoln</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_8">
+    <widget class="QLabel" name="zip_label">
      <property name="geometry">
       <rect>
        <x>170</x>
@@ -342,13 +342,13 @@
       <string>Zip:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="lineEdit_5">
+    <widget class="QLineEdit" name="zip_input">
      <property name="geometry">
       <rect>
        <x>210</x>
        <y>170</y>
        <width>91</width>
-       <height>20</height>
+       <height>21</height>
       </rect>
      </property>
      <property name="font">
@@ -359,16 +359,19 @@
      <property name="text">
       <string/>
      </property>
+     <property name="maxLength">
+      <number>5</number>
+     </property>
      <property name="placeholderText">
       <string>e.g. 12345</string>
      </property>
     </widget>
-    <widget class="QGroupBox" name="groupBox_3">
+    <widget class="QGroupBox" name="contact_group_box">
      <property name="geometry">
       <rect>
        <x>10</x>
        <y>240</y>
-       <width>331</width>
+       <width>301</width>
        <height>101</height>
       </rect>
      </property>
@@ -380,7 +383,7 @@
      <property name="title">
       <string>Preferred Contact</string>
      </property>
-     <widget class="QRadioButton" name="radioButton_3">
+     <widget class="QRadioButton" name="text_button">
       <property name="geometry">
        <rect>
         <x>40</x>
@@ -389,14 +392,32 @@
         <height>17</height>
        </rect>
       </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
       <property name="text">
        <string>Text (SMS)</string>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>16</width>
+        <height>16</height>
+       </size>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+      <property name="checked">
+       <bool>false</bool>
+      </property>
+      <property name="autoExclusive">
+       <bool>true</bool>
       </property>
       <attribute name="buttonGroup">
        <string notr="true">button_group_2</string>
       </attribute>
      </widget>
-     <widget class="QRadioButton" name="radioButton_4">
+     <widget class="QRadioButton" name="call_button">
       <property name="geometry">
        <rect>
         <x>40</x>
@@ -414,7 +435,7 @@
      </widget>
     </widget>
    </widget>
-   <widget class="QGroupBox" name="groupBox_4">
+   <widget class="QGroupBox" name="order_group_box">
     <property name="geometry">
      <rect>
       <x>360</x>
@@ -431,7 +452,7 @@
     <property name="title">
      <string>Select Quantity</string>
     </property>
-    <widget class="QLabel" name="label_9">
+    <widget class="QLabel" name="bottle_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -449,11 +470,11 @@
       <string>16 oz Bottle ($8.00):</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_10">
+    <widget class="QLabel" name="gallon_label">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>110</y>
+       <y>120</y>
        <width>191</width>
        <height>21</height>
       </rect>
@@ -467,7 +488,7 @@
       <string>1 Gallon      ($60.00):</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_11">
+    <widget class="QLabel" name="instruction_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -485,7 +506,7 @@
       <string>Special Instructions:</string>
      </property>
     </widget>
-    <widget class="QTextEdit" name="textEdit">
+    <widget class="QTextEdit" name="instruction_input">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -503,26 +524,26 @@
       <string>e.g. No calamansi, leave at door,...</string>
      </property>
     </widget>
-    <widget class="QPushButton" name="pushButton_2">
+    <widget class="QPushButton" name="add_button">
      <property name="geometry">
       <rect>
        <x>80</x>
-       <y>380</y>
+       <y>372</y>
        <width>161</width>
-       <height>23</height>
+       <height>31</height>
       </rect>
      </property>
      <property name="text">
       <string>ADD TO CART</string>
      </property>
     </widget>
-    <widget class="QSpinBox" name="spinBox">
+    <widget class="QSpinBox" name="bottle_spinbox">
      <property name="geometry">
       <rect>
        <x>190</x>
-       <y>70</y>
+       <y>60</y>
        <width>91</width>
-       <height>21</height>
+       <height>41</height>
       </rect>
      </property>
      <property name="font">
@@ -531,13 +552,13 @@
       </font>
      </property>
     </widget>
-    <widget class="QSpinBox" name="spinBox_2">
+    <widget class="QSpinBox" name="gallon_spinbox">
      <property name="geometry">
       <rect>
        <x>190</x>
        <y>110</y>
        <width>91</width>
-       <height>21</height>
+       <height>41</height>
       </rect>
      </property>
      <property name="font">
@@ -547,7 +568,7 @@
      </property>
     </widget>
    </widget>
-   <widget class="QGroupBox" name="groupBox_5">
+   <widget class="QGroupBox" name="summary_group_box">
     <property name="geometry">
      <rect>
       <x>360</x>
@@ -564,7 +585,7 @@
     <property name="title">
      <string>Order Summary</string>
     </property>
-    <widget class="QLabel" name="label_12">
+    <widget class="QLabel" name="quantity_label">
      <property name="geometry">
       <rect>
        <x>20</x>
@@ -598,7 +619,7 @@
       <enum>Qt::Horizontal</enum>
      </property>
     </widget>
-    <widget class="QLabel" name="label_13">
+    <widget class="QLabel" name="subtotal_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -616,7 +637,7 @@
       <string>Subtotal:  </string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_14">
+    <widget class="QLabel" name="fee_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -634,7 +655,7 @@
       <string>Delivery Fee: </string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_15">
+    <widget class="QLabel" name="total_label">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -654,13 +675,13 @@
       <string>Total:  </string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_18">
+    <widget class="QLabel" name="subtotal_amount_label">
      <property name="geometry">
       <rect>
        <x>210</x>
        <y>90</y>
-       <width>47</width>
-       <height>13</height>
+       <width>91</width>
+       <height>21</height>
       </rect>
      </property>
      <property name="styleSheet">
@@ -670,13 +691,13 @@
       <string>$0.00</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_19">
+    <widget class="QLabel" name="fee_amount_label">
      <property name="geometry">
       <rect>
        <x>210</x>
        <y>120</y>
-       <width>47</width>
-       <height>13</height>
+       <width>91</width>
+       <height>21</height>
       </rect>
      </property>
      <property name="styleSheet">
@@ -686,13 +707,13 @@
       <string>$0.00</string>
      </property>
     </widget>
-    <widget class="QLabel" name="label_20">
+    <widget class="QLabel" name="total_amount_label">
      <property name="geometry">
       <rect>
        <x>210</x>
        <y>150</y>
-       <width>47</width>
-       <height>13</height>
+       <width>91</width>
+       <height>21</height>
       </rect>
      </property>
      <property name="styleSheet">
@@ -703,7 +724,7 @@
      </property>
     </widget>
    </widget>
-   <widget class="QLabel" name="label_16">
+   <widget class="QLabel" name="footnote_label">
     <property name="geometry">
      <rect>
       <x>360</x>
@@ -722,13 +743,13 @@
  &gt;10x 16oz (Omaha), or 1+ Gallon.</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="pushButton_3">
+   <widget class="QPushButton" name="submit_button">
     <property name="geometry">
      <rect>
       <x>360</x>
       <y>830</y>
       <width>161</width>
-      <height>23</height>
+      <height>31</height>
      </rect>
     </property>
     <property name="font">
@@ -740,13 +761,13 @@
      <string>SUBMIT ORDER</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="pushButton_4">
+   <widget class="QPushButton" name="clear_button">
     <property name="geometry">
      <rect>
       <x>570</x>
       <y>830</y>
       <width>101</width>
-      <height>23</height>
+      <height>31</height>
      </rect>
     </property>
     <property name="font">
@@ -758,7 +779,7 @@
      <string>CLEAR</string>
     </property>
    </widget>
-   <widget class="QLabel" name="label_17">
+   <widget class="QLabel" name="confirm_label">
     <property name="geometry">
      <rect>
       <x>360</x>
