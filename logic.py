@@ -33,6 +33,7 @@ class Logic(QMainWindow, Ui_OrderTicket):
         self.add_button.clicked.connect(self.add_to_cart)
         self.submit_button.clicked.connect(self.submit_order)
         self.clear_button.clicked.connect(self.clear_form)
+        self.name_input.textChanged.connect(self.clear_name_reminder)
 
     def load_orders(self) -> None:
         """
@@ -298,3 +299,13 @@ class Logic(QMainWindow, Ui_OrderTicket):
 
         self.add_button.setText("ADD TO CART")
         self.phone_input.setFocus()
+
+    def clear_name_reminder(self) -> None:
+        """
+        Clear the missing-name reminder from the status and confirmation labels once the user enter a name.
+        """
+        if self.name_input.text().strip():
+            if "enter a name" in self.status_label.text().lower():
+                self.status_label.clear()
+            if "enter a name" in self.confirm_label.text().lower():
+                self.confirm_label.clear()

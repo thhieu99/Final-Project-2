@@ -295,7 +295,7 @@ class Ui_OrderTicket(object):
         self.subtotal_label.setFont(font)
         self.subtotal_label.setObjectName("subtotal_label")
         self.fee_label = QtWidgets.QLabel(parent=self.summary_group_box)
-        self.fee_label.setGeometry(QtCore.QRect(10, 120, 101, 16))
+        self.fee_label.setGeometry(QtCore.QRect(10, 120, 101, 21))
         font = QtGui.QFont()
         font.setPointSize(12)
         self.fee_label.setFont(font)
