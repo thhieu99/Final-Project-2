@@ -1,4 +1,4 @@
-# Form implementation generated from reading ui file 'project 2.ui'
+# Form implementation generated from reading ui file 'project 2_test.ui'
 #
 # Created by: PyQt6 UI code generator 6.12.1
 #
@@ -15,6 +15,64 @@ class Ui_OrderTicket(object):
         OrderTicket.resize(700, 975)
         OrderTicket.setMinimumSize(QtCore.QSize(700, 975))
         OrderTicket.setMaximumSize(QtCore.QSize(700, 975))
+        OrderTicket.setStyleSheet("QMainWindow, QWidget#centralwidget {\n"
+"    background-color: #FAFDF7;\n"
+"    font-family: \"Segoe UI\", Arial, sans-serif;\n"
+"    color: #1A2E05;\n"
+"}\n"
+"\n"
+"QGroupBox {\n"
+"    background-color: #F3F8EC;\n"
+"    border: 1px solid #D5E5C3;\n"
+"    border-radius: 10px;\n"
+"    margin-top: 14px;\n"
+"    font-size: 14px;\n"
+"    font-weight: bold;\n"
+"    color: #365314;\n"
+"}\n"
+"QGroupBox::title {\n"
+"    subcontrol-origin: margin;\n"
+"    subcontrol-position: top left;\n"
+"    left: 14px;\n"
+"    padding: 0 6px;\n"
+"}\n"
+"\n"
+"QLineEdit, QTextEdit, QSpinBox {\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #C5D9B0;\n"
+"    border-radius: 6px;\n"
+"    padding: 4px 8px;\n"
+"    font-size: 13px;\n"
+"    color: #1A2E05;\n"
+"}\n"
+"QLineEdit:focus, QTextEdit:focus, QSpinBox:focus {\n"
+"    border: 1.5px solid #4D7C0F;\n"
+"}\n"
+"\n"
+"QRadioButton {\n"
+"    font-size: 13px;\n"
+"    spacing: 8px;\n"
+"    color: #1A2E05;\n"
+"}\n"
+"QRadioButton::indicator {\n"
+"    width: 16px;\n"
+"    height: 16px;\n"
+"}\n"
+"\n"
+"QPushButton {\n"
+"    background-color: #E8EFE0;\n"
+"    border: 1px solid #C5D9B0;\n"
+"    border-radius: 8px;\n"
+"    font-size: 13px;\n"
+"    font-weight: bold;\n"
+"    color: #365314;\n"
+"}\n"
+"QPushButton:hover {\n"
+"    background-color: #DCE7D0;\n"
+"}\n"
+"QPushButton:pressed {\n"
+"    background-color: #CCE0B8;\n"
+"}")
         self.centralwidget = QtWidgets.QWidget(parent=OrderTicket)
         self.centralwidget.setObjectName("centralwidget")
         self.title_label = QtWidgets.QLabel(parent=self.centralwidget)
@@ -30,7 +88,9 @@ class Ui_OrderTicket(object):
         self.customer_group_box = QtWidgets.QGroupBox(parent=self.centralwidget)
         self.customer_group_box.setGeometry(QtCore.QRect(20, 100, 321, 181))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.customer_group_box.setFont(font)
         self.customer_group_box.setObjectName("customer_group_box")
         self.phone_label = QtWidgets.QLabel(parent=self.customer_group_box)
@@ -40,11 +100,20 @@ class Ui_OrderTicket(object):
         self.phone_label.setFont(font)
         self.phone_label.setObjectName("phone_label")
         self.phone_input = QtWidgets.QLineEdit(parent=self.customer_group_box)
-        self.phone_input.setGeometry(QtCore.QRect(100, 40, 131, 21))
+        self.phone_input.setGeometry(QtCore.QRect(100, 30, 131, 31))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.phone_input.setFont(font)
+        self.phone_input.setText("")
         self.phone_input.setObjectName("phone_input")
+        self.check_button = QtWidgets.QPushButton(parent=self.customer_group_box)
+        self.check_button.setGeometry(QtCore.QRect(240, 32, 71, 31))
+        font = QtGui.QFont()
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
+        self.check_button.setFont(font)
+        self.check_button.setObjectName("check_button")
         self.name_label = QtWidgets.QLabel(parent=self.customer_group_box)
         self.name_label.setGeometry(QtCore.QRect(20, 80, 61, 16))
         font = QtGui.QFont()
@@ -52,27 +121,25 @@ class Ui_OrderTicket(object):
         self.name_label.setFont(font)
         self.name_label.setObjectName("name_label")
         self.name_input = QtWidgets.QLineEdit(parent=self.customer_group_box)
-        self.name_input.setGeometry(QtCore.QRect(100, 80, 201, 21))
+        self.name_input.setGeometry(QtCore.QRect(100, 70, 201, 31))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.name_input.setFont(font)
         self.name_input.setObjectName("name_input")
         self.status_label = QtWidgets.QLabel(parent=self.customer_group_box)
-        self.status_label.setGeometry(QtCore.QRect(20, 120, 311, 16))
+        self.status_label.setGeometry(QtCore.QRect(20, 120, 291, 51))
         font = QtGui.QFont()
         font.setPointSize(12)
         self.status_label.setFont(font)
+        self.status_label.setAlignment(QtCore.Qt.AlignmentFlag.AlignLeading|QtCore.Qt.AlignmentFlag.AlignLeft|QtCore.Qt.AlignmentFlag.AlignTop)
+        self.status_label.setWordWrap(True)
         self.status_label.setObjectName("status_label")
-        self.check_button = QtWidgets.QPushButton(parent=self.customer_group_box)
-        self.check_button.setGeometry(QtCore.QRect(240, 42, 71, 21))
-        font = QtGui.QFont()
-        font.setPointSize(12)
-        self.check_button.setFont(font)
-        self.check_button.setObjectName("check_button")
         self.delivery_group_box = QtWidgets.QGroupBox(parent=self.centralwidget)
         self.delivery_group_box.setGeometry(QtCore.QRect(20, 320, 321, 351))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.delivery_group_box.setFont(font)
         self.delivery_group_box.setObjectName("delivery_group_box")
         self.area_label = QtWidgets.QLabel(parent=self.delivery_group_box)
@@ -84,7 +151,7 @@ class Ui_OrderTicket(object):
         self.lincoln_button = QtWidgets.QRadioButton(parent=self.delivery_group_box)
         self.lincoln_button.setGeometry(QtCore.QRect(50, 70, 91, 17))
         font = QtGui.QFont()
-        font.setPointSize(12)
+        font.setPointSize(-1)
         self.lincoln_button.setFont(font)
         self.lincoln_button.setObjectName("lincoln_button")
         self.button_group_1 = QtWidgets.QButtonGroup(OrderTicket)
@@ -93,7 +160,7 @@ class Ui_OrderTicket(object):
         self.omaha_button = QtWidgets.QRadioButton(parent=self.delivery_group_box)
         self.omaha_button.setGeometry(QtCore.QRect(50, 100, 171, 17))
         font = QtGui.QFont()
-        font.setPointSize(12)
+        font.setPointSize(-1)
         self.omaha_button.setFont(font)
         self.omaha_button.setObjectName("omaha_button")
         self.button_group_1.addButton(self.omaha_button)
@@ -104,9 +171,9 @@ class Ui_OrderTicket(object):
         self.street_label.setFont(font)
         self.street_label.setObjectName("street_label")
         self.street_input = QtWidgets.QLineEdit(parent=self.delivery_group_box)
-        self.street_input.setGeometry(QtCore.QRect(60, 130, 241, 21))
+        self.street_input.setGeometry(QtCore.QRect(60, 120, 241, 31))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.street_input.setFont(font)
         self.street_input.setObjectName("street_input")
         self.city_label = QtWidgets.QLabel(parent=self.delivery_group_box)
@@ -116,9 +183,9 @@ class Ui_OrderTicket(object):
         self.city_label.setFont(font)
         self.city_label.setObjectName("city_label")
         self.city_input = QtWidgets.QLineEdit(parent=self.delivery_group_box)
-        self.city_input.setGeometry(QtCore.QRect(60, 170, 91, 21))
+        self.city_input.setGeometry(QtCore.QRect(60, 159, 91, 41))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.city_input.setFont(font)
         self.city_input.setText("")
         self.city_input.setObjectName("city_input")
@@ -129,9 +196,9 @@ class Ui_OrderTicket(object):
         self.zip_label.setFont(font)
         self.zip_label.setObjectName("zip_label")
         self.zip_input = QtWidgets.QLineEdit(parent=self.delivery_group_box)
-        self.zip_input.setGeometry(QtCore.QRect(210, 170, 91, 21))
+        self.zip_input.setGeometry(QtCore.QRect(210, 160, 91, 41))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.zip_input.setFont(font)
         self.zip_input.setText("")
         self.zip_input.setMaxLength(5)
@@ -139,16 +206,13 @@ class Ui_OrderTicket(object):
         self.contact_group_box = QtWidgets.QGroupBox(parent=self.delivery_group_box)
         self.contact_group_box.setGeometry(QtCore.QRect(10, 240, 301, 101))
         font = QtGui.QFont()
-        font.setPointSize(12)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.contact_group_box.setFont(font)
         self.contact_group_box.setObjectName("contact_group_box")
         self.text_button = QtWidgets.QRadioButton(parent=self.contact_group_box)
         self.text_button.setGeometry(QtCore.QRect(40, 30, 111, 17))
-        self.text_button.setAutoFillBackground(False)
-        self.text_button.setIconSize(QtCore.QSize(16, 16))
-        self.text_button.setCheckable(True)
-        self.text_button.setChecked(False)
-        self.text_button.setAutoExclusive(True)
         self.text_button.setObjectName("text_button")
         self.button_group_2 = QtWidgets.QButtonGroup(OrderTicket)
         self.button_group_2.setObjectName("button_group_2")
@@ -160,7 +224,9 @@ class Ui_OrderTicket(object):
         self.order_group_box = QtWidgets.QGroupBox(parent=self.centralwidget)
         self.order_group_box.setGeometry(QtCore.QRect(360, 100, 321, 411))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.order_group_box.setFont(font)
         self.order_group_box.setObjectName("order_group_box")
         self.bottle_label = QtWidgets.QLabel(parent=self.order_group_box)
@@ -184,28 +250,30 @@ class Ui_OrderTicket(object):
         self.instruction_input = QtWidgets.QTextEdit(parent=self.order_group_box)
         self.instruction_input.setGeometry(QtCore.QRect(10, 220, 301, 101))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.instruction_input.setFont(font)
         self.instruction_input.setObjectName("instruction_input")
         self.add_button = QtWidgets.QPushButton(parent=self.order_group_box)
-        self.add_button.setGeometry(QtCore.QRect(80, 372, 161, 31))
+        self.add_button.setGeometry(QtCore.QRect(80, 380, 161, 23))
         self.add_button.setObjectName("add_button")
         self.bottle_spinbox = QtWidgets.QSpinBox(parent=self.order_group_box)
         self.bottle_spinbox.setGeometry(QtCore.QRect(190, 60, 91, 41))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.bottle_spinbox.setFont(font)
         self.bottle_spinbox.setObjectName("bottle_spinbox")
         self.gallon_spinbox = QtWidgets.QSpinBox(parent=self.order_group_box)
         self.gallon_spinbox.setGeometry(QtCore.QRect(190, 110, 91, 41))
         font = QtGui.QFont()
-        font.setPointSize(10)
+        font.setPointSize(-1)
         self.gallon_spinbox.setFont(font)
         self.gallon_spinbox.setObjectName("gallon_spinbox")
         self.summary_group_box = QtWidgets.QGroupBox(parent=self.centralwidget)
         self.summary_group_box.setGeometry(QtCore.QRect(360, 540, 321, 181))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.summary_group_box.setFont(font)
         self.summary_group_box.setObjectName("summary_group_box")
         self.quantity_label = QtWidgets.QLabel(parent=self.summary_group_box)
@@ -241,15 +309,15 @@ class Ui_OrderTicket(object):
         self.total_label.setFont(font)
         self.total_label.setObjectName("total_label")
         self.subtotal_amount_label = QtWidgets.QLabel(parent=self.summary_group_box)
-        self.subtotal_amount_label.setGeometry(QtCore.QRect(210, 90, 91, 21))
+        self.subtotal_amount_label.setGeometry(QtCore.QRect(210, 90, 111, 21))
         self.subtotal_amount_label.setStyleSheet("font-size: 14px;")
         self.subtotal_amount_label.setObjectName("subtotal_amount_label")
         self.fee_amount_label = QtWidgets.QLabel(parent=self.summary_group_box)
-        self.fee_amount_label.setGeometry(QtCore.QRect(210, 120, 91, 21))
+        self.fee_amount_label.setGeometry(QtCore.QRect(210, 120, 101, 21))
         self.fee_amount_label.setStyleSheet("font-size: 14px;")
         self.fee_amount_label.setObjectName("fee_amount_label")
         self.total_amount_label = QtWidgets.QLabel(parent=self.summary_group_box)
-        self.total_amount_label.setGeometry(QtCore.QRect(210, 150, 91, 21))
+        self.total_amount_label.setGeometry(QtCore.QRect(210, 150, 101, 21))
         self.total_amount_label.setStyleSheet("font-size: 14px;")
         self.total_amount_label.setObjectName("total_amount_label")
         self.footnote_label = QtWidgets.QLabel(parent=self.centralwidget)
@@ -259,15 +327,19 @@ class Ui_OrderTicket(object):
         self.footnote_label.setFont(font)
         self.footnote_label.setObjectName("footnote_label")
         self.submit_button = QtWidgets.QPushButton(parent=self.centralwidget)
-        self.submit_button.setGeometry(QtCore.QRect(360, 830, 161, 31))
+        self.submit_button.setGeometry(QtCore.QRect(360, 830, 161, 23))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.submit_button.setFont(font)
         self.submit_button.setObjectName("submit_button")
         self.clear_button = QtWidgets.QPushButton(parent=self.centralwidget)
-        self.clear_button.setGeometry(QtCore.QRect(570, 830, 101, 31))
+        self.clear_button.setGeometry(QtCore.QRect(570, 830, 101, 23))
         font = QtGui.QFont()
-        font.setPointSize(14)
+        font.setPointSize(-1)
+        font.setBold(True)
+        font.setWeight(75)
         self.clear_button.setFont(font)
         self.clear_button.setObjectName("clear_button")
         self.confirm_label = QtWidgets.QLabel(parent=self.centralwidget)
@@ -290,9 +362,9 @@ class Ui_OrderTicket(object):
         self.title_label.setText(_translate("OrderTicket", "FRESH SUGARCANE JUICE ORDER"))
         self.customer_group_box.setTitle(_translate("OrderTicket", "    Customer Info"))
         self.phone_label.setText(_translate("OrderTicket", "Phone:"))
+        self.check_button.setText(_translate("OrderTicket", "Check"))
         self.name_label.setText(_translate("OrderTicket", "Name:"))
         self.status_label.setText(_translate("OrderTicket", "Status:"))
-        self.check_button.setText(_translate("OrderTicket", "Check"))
         self.delivery_group_box.setTitle(_translate("OrderTicket", "Delivery && Contact (New Customer)"))
         self.area_label.setText(_translate("OrderTicket", "Delivery Area:"))
         self.lincoln_button.setText(_translate("OrderTicket", "Lincoln"))
